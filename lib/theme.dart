@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-// Centralized theme configuration for the entire app
 class AppTheme {
   // Color constants
   static const Color primaryColor = Color(0xFF527DA3);

@@ -124,8 +124,6 @@ class _ChatScreenState extends State<ChatScreen> {
   }
 }
 
-// STATELESS widget for message input UI
-// Parent manages the controller and callback
 class _MessageInput extends StatelessWidget {
   final TextEditingController controller;
   final VoidCallback onSend;

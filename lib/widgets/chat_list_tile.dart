@@ -6,8 +6,7 @@ import '../data/sample_data.dart';
 import 'chat_avatar.dart';
 import 'unread_badge.dart';
 
-// REUSABLE WIDGET: Individual chat list item
-// STATELESS - receives data and callbacks, no internal state
+// Individual chat list item
 class ChatListTile extends StatelessWidget {
   final ChatItem chat;
   final VoidCallback onTap;
